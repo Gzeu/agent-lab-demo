@@ -1,0 +1,10 @@
+{
+  "name": "agent-lab-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Proiect inițializat de 🧭 Arhitect în GitHub Agent Lab (Node).",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
