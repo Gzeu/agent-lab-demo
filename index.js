@@ -1,4 +1,4 @@
 export function greet(name = "lume") {
-  if (name === null || name === undefined) name = "lume";
+  if (typeof name !== "string") name = "lume";
   return `Salut, ${name}!`;
 }
