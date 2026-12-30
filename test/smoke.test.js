@@ -13,4 +13,6 @@ test("greet with empty string", () => {
 test("greet with null or undefined", () => {
   assert.doesNotThrow(() => greet(null));
   assert.doesNotThrow(() => greet(undefined));
+  assert.equal(greet(null), "Salut, !");
+  assert.equal(greet(undefined), "Salut, !");
 });
