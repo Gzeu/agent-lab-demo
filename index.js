@@ -1,4 +1,5 @@
 export function greet(name = "lume") {
-  if (typeof name !== "string") name = "lume";
-  return `Salut, ${name}!`;
+  const sanitizedName = typeof name === "string" ? name.trim() : "lume";
+  const finalName = sanitizedName === "" ? "lume" : sanitizedName;
+  return `Salut, ${finalName}!`;
 }
